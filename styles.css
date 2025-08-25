@@ -1,0 +1,86 @@
+:root {
+    --pastel-pink: #FFD1DC;
+    --pastel-blue: #A7C7E7;
+    --pastel-green: #C1E1C1;
+    --pastel-purple: #D8BFD8;
+    --pastel-yellow: #FFFAA0;
+    --pastel-teal: #99E2E3;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #FAFAFA;
+    color: #333;
+    scroll-behavior: smooth;
+}
+
+.section {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.pastel-pink-bg {
+    background-color: var(--pastel-pink);
+}
+
+.pastel-blue-bg {
+    background-color: var(--pastel-blue);
+}
+
+.pastel-green-bg {
+    background-color: var(--pastel-green);
+}
+
+.pastel-purple-bg {
+    background-color: var(--pastel-purple);
+}
+
+.pastel-yellow-bg {
+    background-color: var(--pastel-yellow);
+}
+
+.pastel-teal-bg {
+    background-color: var(--pastel-teal);
+}
+
+.nav-link {
+    transition: all 0.3s ease;
+}
+
+.nav-link:hover {
+    transform: translateY(-3px);
+}
+
+.skill-card {
+    transition: all 0.3s ease;
+}
+
+.skill-card:hover {
+    transform: scale(1.05);
+}
+
+.hobby-card {
+    transition: all 0.3s ease;
+}
+
+.hobby-card:hover {
+    transform: translateY(-10px);
+}
+
+.contact-input {
+    transition: all 0.3s ease;
+}
+
+.contact-input:focus {
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(167, 199, 231, 0.5);
+}
+
+@media (max-width: 768px) {
+    .section {
+        padding: 2rem 1rem;
+    }
+}
